@@ -1,0 +1,137 @@
+{
+  "display-large": {
+    "size": 56,
+    "line-height": 64,
+    "weight": 600,
+    "tracking": -1.4,
+    "emphasized": {
+      "weight": 700
+    }
+  },
+  "display-medium": {
+    "size": 44,
+    "line-height": 52,
+    "weight": 600,
+    "tracking": -1,
+    "emphasized": {
+      "weight": 700
+    }
+  },
+  "display-small": {
+    "size": 36,
+    "line-height": 44,
+    "weight": 600,
+    "tracking": -0.7,
+    "emphasized": {
+      "weight": 700
+    }
+  },
+  "headline-large": {
+    "size": 32,
+    "line-height": 40,
+    "weight": 600,
+    "tracking": -0.6,
+    "emphasized": {
+      "weight": 700
+    }
+  },
+  "headline-medium": {
+    "size": 28,
+    "line-height": 36,
+    "weight": 600,
+    "tracking": -0.4,
+    "emphasized": {
+      "weight": 700
+    }
+  },
+  "headline-small": {
+    "size": 24,
+    "line-height": 32,
+    "weight": 600,
+    "tracking": -0.3,
+    "emphasized": {
+      "weight": 700
+    }
+  },
+  "title-large": {
+    "size": 22,
+    "line-height": 28,
+    "weight": 600,
+    "tracking": -0.2,
+    "emphasized": {
+      "weight": 700
+    }
+  },
+  "title-medium": {
+    "size": 17,
+    "line-height": 24,
+    "weight": 600,
+    "tracking": 0,
+    "emphasized": {
+      "weight": 700
+    }
+  },
+  "title-small": {
+    "size": 15,
+    "line-height": 20,
+    "weight": 600,
+    "tracking": 0,
+    "emphasized": {
+      "weight": 700
+    }
+  },
+  "body-large": {
+    "size": 16,
+    "line-height": 24,
+    "weight": 400,
+    "tracking": 0,
+    "emphasized": {
+      "weight": 600
+    }
+  },
+  "body-medium": {
+    "size": 14,
+    "line-height": 20,
+    "weight": 400,
+    "tracking": 0,
+    "emphasized": {
+      "weight": 600
+    }
+  },
+  "body-small": {
+    "size": 12,
+    "line-height": 18,
+    "weight": 400,
+    "tracking": 0.1,
+    "emphasized": {
+      "weight": 600
+    }
+  },
+  "label-large": {
+    "size": 14,
+    "line-height": 20,
+    "weight": 500,
+    "tracking": 0.1,
+    "emphasized": {
+      "weight": 700
+    }
+  },
+  "label-medium": {
+    "size": 13,
+    "line-height": 18,
+    "weight": 500,
+    "tracking": 0.1,
+    "emphasized": {
+      "weight": 700
+    }
+  },
+  "label-small": {
+    "size": 12,
+    "line-height": 16,
+    "weight": 500,
+    "tracking": 0.2,
+    "emphasized": {
+      "weight": 700
+    }
+  }
+}

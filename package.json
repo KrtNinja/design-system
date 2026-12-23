@@ -1,0 +1,13 @@
+{
+  "name": "design-system",
+  "private": true,
+  "engines": { "node": "24.x" },
+  "scripts": {
+    "build": "node node_modules/design-forge/core/scripts/generate.js design && node node_modules/design-forge/core/scripts/assemble.js design && node node_modules/design-forge/web/build.js design/tokens.json design/tokens.css",
+    "test": "node --test"
+  },
+  "devDependencies": {
+    "design-forge": "https://codeload.github.com/KrtNinja/design-forge/tar.gz/20117805fbbec58b4111e3a588c3b8b3733960ea",
+    "saxes": "6.0.0"
+  }
+}
