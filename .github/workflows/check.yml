@@ -1,0 +1,25 @@
+name: Проверка дизайн-системы
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: node node_modules/design-forge/core/scripts/check.js svg resources/icons/*.svg
+      - run: npm run build
+      - run: git ls-files --error-unmatch tokens.json && git diff --exit-code -- tokens.json
