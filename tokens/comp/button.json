@@ -1,0 +1,48 @@
+{
+  "comp": {
+    "button": {
+      "container": {
+        "min-height": { "$type": "dimension", "$value": 32 },
+        "shape": "{sys.shape.corner.medium}"
+      },
+      "label-text": "{sys.typescale.emphasized.label-medium}",
+      "icon-size": "{comp.button.label-text.line-height}",
+      "icon-label-space": { "$type": "dimension", "$value": 7 },
+      "horizontal-space": "{sys.measurement.space175}",
+      "vertical-space": "{sys.measurement.space75}",
+
+      "filled": {
+        "background": "{sys.color.primary}",
+        "content": "{sys.color.on-primary}",
+        "state-layer": { "$type": "color", "$value": "#000000" },
+        "outline-color": { "$type": "color", "$value": "transparent" },
+        "role": {
+          "warning": {
+            "background": "{sys.color.warning}",
+            "content": "{sys.color.on-warning}",
+            "outline-color": "{sys.color.on-warning-container}"
+          }
+        }
+      },
+      "outlined": {
+        "background": { "$type": "color", "$value": "transparent" },
+        "content": "{sys.color.on-surface}",
+        "outline-color": "{comp.button.outlined.content}",
+        "state-layer": "{comp.button.outlined.content}"
+      },
+      "outline-width": { "$type": "dimension", "$value": 1 },
+      "hover-opacity": "{sys.state.hover.state-layer-opacity}",
+      "pressed-opacity": "{sys.state.pressed.state-layer-opacity}",
+      "focus": {
+        "color": "{sys.color.focus}",
+        "width": "{sys.state.focus-indicator.thickness}",
+        "offset": "{sys.state.focus-indicator.outer-offset}"
+      },
+      "disabled": {
+        "color": "{sys.color.on-surface}",
+        "content-opacity": "{sys.state.disabled.state-layer-opacity}",
+        "container-opacity": { "$type": "opacity", "$value": 12 }
+      }
+    }
+  }
+}
