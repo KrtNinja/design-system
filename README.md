@@ -41,10 +41,10 @@ body {
 
 ### Сменить цвет бренда
 
-Подберите ближайшую заливку для белой подписи. Укажите новый цвет первым аргументом после `match`. Перенесите результат в `primary` обеих тем [палитры](foundations/colors.json) и повторите сборку.
+Задайте новый цвет в [токене бренда](tokens/brand.json) и укажите его первым аргументом после `match`. Команда проверит контраст с белой подписью и при необходимости подберёт ближайшую подходящую заливку. Перенесите результат в `primary` обеих тем [палитры](foundations/colors.json) и повторите сборку.
 
 ```sh
-node node_modules/design-forge/core/foundations/colors/scripts/palette.js match "#1E9B7F" "#FFFFFF"
+node node_modules/design-forge/core/foundations/colors/scripts/palette.js match "#038A25" "#FFFFFF"
 ```
 
 Статьи, иконки и токены кнопки взяты из базового примера по [лицензии MIT](docs/LICENSE). Для [Manrope 4.505](https://github.com/google/fonts/tree/main/ofl/manrope) действует [SIL OFL 1.1](resources/fonts/OFL.txt).
