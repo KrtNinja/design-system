@@ -1,0 +1,13 @@
+{
+  "name": "design-system",
+  "private": true,
+  "engines": { "node": "24.x" },
+  "scripts": {
+    "check": "design-forge check",
+    "build": "design-forge build"
+  },
+  "devDependencies": {
+    "design-forge": "https://codeload.github.com/KrtNinja/design-forge/tar.gz/7dac66fe20b86b02e448a794195a590a69512924",
+    "saxes": "6.0.0"
+  }
+}

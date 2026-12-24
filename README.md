@@ -1,0 +1,50 @@
+# Дизайн-система
+
+Светлая и тёмная темы для веб-интерфейсов с таблицами, списками и формами.
+
+[Как применять оформление](docs/README.md) · [Цветовые роли](docs/foundations/colors/color-roles.md) · [Кнопка](docs/components/button/README.md)
+
+## Использовать в приложении
+
+Возьмите из одной версии [правила](docs/), [шрифт и иконки](resources/) и [tokens.json](tokens.json). Держите их рядом. Готовые токены можно читать без установки зависимостей. Разметку и поведение кнопки реализует приложение.
+
+Чтобы получить переменные CSS, выполните в корне репозитория с Node.js 24 следующие команды. Файл появится рядом с папкой проекта.
+
+```sh
+npm ci
+node node_modules/design-forge/web/build.js tokens.json ../tokens.css
+```
+
+Подключите CSS и [Manrope](docs/README.md#темы-и-ресурсы). По умолчанию тема следует настройке браузера. Для ручного выбора задайте свойство `color-scheme` со значением `dark` или `light`.
+
+```css
+body {
+  background: var(--ds-sys-color-surface);
+  color: var(--ds-sys-color-on-surface);
+  font-family: Manrope, system-ui, sans-serif;
+}
+
+.card {
+  background: var(--ds-sys-color-surface-container);
+}
+```
+
+## Изменить оформление
+
+Сборка использует [Design Forge 0.1.0](https://github.com/KrtNinja/design-forge/tree/7dac66fe20b86b02e448a794195a590a69512924). Версия закреплена в [package-lock.json](package-lock.json).
+
+1. Установите зависимости командой `npm ci`. Измените [параметры основ](foundations/), [цвет бренда](tokens/brand.json) или [токены кнопки](tokens/comp/button.json).
+2. Проверьте исходники командой `npm run check`. Соберите `tokens.json` командой `npm run build`. При сборке папка `tokens/generated/` заменяется целиком.
+3. [Проверьте экран](docs/README.md#проверка-на-экране) в обеих темах. Сохраните исходники, результат сборки и изменения в правилах вместе.
+
+В каждом PR [GitHub Actions](.github/workflows/check.yml) проверяет SVG и сверяет новую сборку с сохранённым `tokens.json`.
+
+### Сменить цвет бренда
+
+Подберите ближайшую заливку для белой подписи. Укажите новый цвет первым аргументом после `match`. Перенесите результат в `primary` обеих тем [палитры](foundations/colors.json) и повторите сборку.
+
+```sh
+node node_modules/design-forge/core/foundations/colors/scripts/palette.js match "#1E9B7F" "#FFFFFF"
+```
+
+Статьи, иконки и токены кнопки взяты из базового примера по [лицензии MIT](docs/LICENSE). Для [Manrope 4.505](https://github.com/google/fonts/tree/main/ofl/manrope) действует [SIL OFL 1.1](resources/fonts/OFL.txt).
