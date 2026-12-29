@@ -1,0 +1,15 @@
+#!/bin/sh
+set -eu
+
+# Собираем только то, что попадёт в коммит, в отдельной папке.
+snapshot=$(mktemp -d)
+trap 'rm -rf "$snapshot"' EXIT
+git checkout-index --all --prefix="$snapshot/"
+
+node node_modules/design-forge/core/scripts/check.js svg "$snapshot"/resources/icons/*.svg >/dev/null
+npm run --silent build -- "$snapshot" >/dev/null
+
+if ! git show :tokens.json | git diff --no-index --quiet -- - "$snapshot/tokens.json"; then
+  echo 'Обновите tokens.json командой npm run build и добавьте его в коммит через git add tokens.json.' >&2
+  exit 1
+fi

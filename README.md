@@ -37,7 +37,9 @@ body {
 2. Проверьте исходники командой `npm run check`. Соберите `tokens.json` командой `npm run build`. При сборке папка `tokens/generated/` заменяется целиком.
 3. [Проверьте экран](docs/README.md#проверка-на-экране) в обеих темах. Сохраните исходники, результат сборки и изменения в правилах вместе.
 
-В каждом PR [GitHub Actions](.github/workflows/check.yml) проверяет [иконки SVG](resources/icons/) и сверяет новую сборку с сохранённым `tokens.json`.
+`npm install` и `npm ci` задают `core.hooksPath=.githooks` для этого репозитория. Перед коммитом Git [проверяет иконки SVG и актуальность `tokens.json`](.githooks/pre-commit) на копии подготовленных к коммиту файлов.
+
+Чтобы запустить проверку вручную, выполните `npm run verify`. Эту же команду выполняет [GitHub Actions](.github/workflows/check.yml) в каждом PR.
 
 ### Сменить цвет бренда
 
