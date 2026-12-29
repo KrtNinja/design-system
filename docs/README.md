@@ -18,7 +18,7 @@
 
 - **Шрифт.** [Подключите SB Sans Text](../resources/fonts/) из ресурсов приложения. Для стилей текста нужны начертания 400, 500 и 700.
 - **Иконки.** Выберите знак из [набора SVG](../resources/icons/). Чтобы одноцветная иконка унаследовала цвет подписи, вставьте SVG с `currentColor` прямо в разметку. Рядом с датой в стиле `sys.typescale.body-medium` используйте [часы](../resources/icons/access-time.svg) размером 16 × 16 при масштабе 100 %. Отмерьте до текста `sys.measurement.space100`.
-- **Изображения.** Для логотипов, иллюстраций и заглушек используйте [resources/images/](../resources/images/). [Пример логотипа](../resources/images/logo.svg) доступен на условиях [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/deed.ru).
+- **Изображения.** Для логотипов, иллюстраций и заглушек используйте [resources/images/](../resources/images/). Сохраните исходный градиент [логотипа](../resources/images/logo.svg).
 
 ## Компоненты
 
