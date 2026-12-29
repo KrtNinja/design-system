@@ -6,7 +6,7 @@
 
 ## Использовать в приложении
 
-Возьмите из одной версии [правила](docs/), [шрифт и иконки](resources/) и [tokens.json](tokens.json). Держите их рядом. Готовые токены можно читать без установки зависимостей. Разметку и поведение кнопки реализует приложение.
+Возьмите из одной версии [правила](docs/), [иконки и логотип](resources/) и [tokens.json](tokens.json). Держите их рядом. Готовые токены можно читать без установки зависимостей. Разметку и поведение кнопки реализует приложение.
 
 Чтобы получить переменные CSS, выполните в корне репозитория с Node.js 24 следующие команды. Файл появится рядом с папкой проекта.
 
@@ -15,13 +15,13 @@ npm ci
 node node_modules/design-forge/web/build.js tokens.json ../tokens.css
 ```
 
-Подключите CSS и [Manrope](docs/README.md#темы-и-ресурсы). По умолчанию тема следует настройке браузера. Для ручного выбора задайте свойство `color-scheme` со значением `dark` или `light`.
+Подключите CSS и [SB Sans Text](resources/fonts/). По умолчанию тема следует настройке браузера. Для ручного выбора задайте свойство `color-scheme` со значением `dark` или `light`.
 
 ```css
 body {
   background: var(--ds-sys-color-surface);
   color: var(--ds-sys-color-on-surface);
-  font-family: Manrope, system-ui, sans-serif;
+  font-family: 'SB Sans Text', system-ui, sans-serif;
 }
 
 .card {
@@ -37,7 +37,7 @@ body {
 2. Проверьте исходники командой `npm run check`. Соберите `tokens.json` командой `npm run build`. При сборке папка `tokens/generated/` заменяется целиком.
 3. [Проверьте экран](docs/README.md#проверка-на-экране) в обеих темах. Сохраните исходники, результат сборки и изменения в правилах вместе.
 
-В каждом PR [GitHub Actions](.github/workflows/check.yml) проверяет SVG и сверяет новую сборку с сохранённым `tokens.json`.
+В каждом PR [GitHub Actions](.github/workflows/check.yml) проверяет [иконки SVG](resources/icons/) и сверяет новую сборку с сохранённым `tokens.json`.
 
 ### Сменить цвет бренда
 
@@ -47,4 +47,4 @@ body {
 node node_modules/design-forge/core/foundations/colors/scripts/palette.js match "#038A25" "#FFFFFF"
 ```
 
-Статьи, иконки и токены кнопки взяты из базового примера по [лицензии MIT](docs/LICENSE). Для [Manrope 4.505](https://github.com/google/fonts/tree/main/ofl/manrope) действует [SIL OFL 1.1](resources/fonts/OFL.txt).
+Статьи и токены кнопки взяты из базового примера по [лицензии MIT](docs/LICENSE).
