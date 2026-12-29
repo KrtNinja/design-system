@@ -8,7 +8,7 @@
     "build": "design-forge build"
   },
   "devDependencies": {
-    "design-forge": "https://codeload.github.com/KrtNinja/design-forge/tar.gz/7dac66fe20b86b02e448a794195a590a69512924",
+    "design-forge": "https://codeload.github.com/KrtNinja/design-forge/tar.gz/c5894eb6f27ce289ce11af0040a86afa00b2cd93",
     "saxes": "6.0.0"
   }
 }

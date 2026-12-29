@@ -31,7 +31,7 @@ body {
 
 ## Изменить оформление
 
-Сборка использует [Design Forge 0.1.0](https://github.com/KrtNinja/design-forge/tree/7dac66fe20b86b02e448a794195a590a69512924). Версия закреплена в [package-lock.json](package-lock.json).
+Для сборки используется [Design Forge `c5894eb`](https://github.com/KrtNinja/design-forge/tree/c5894eb6f27ce289ce11af0040a86afa00b2cd93). Версия закреплена в [package-lock.json](package-lock.json).
 
 1. Установите зависимости командой `npm ci`. Измените [параметры основ](foundations/), [цвет бренда](tokens/brand.json) или [токены кнопки](tokens/comp/button.json).
 2. Проверьте исходники командой `npm run check`. Соберите `tokens.json` командой `npm run build`. При сборке папка `tokens/generated/` заменяется целиком.
